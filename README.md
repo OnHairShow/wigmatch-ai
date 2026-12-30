@@ -4,6 +4,10 @@ A free, static **AI Face Shape & Wig Style Finder**. MediaPipe finds facial land
 
 No backend, account, API key or build step is required. Photos are never uploaded.
 
+**Try it live:** https://onhairshow.github.io/wigmatch-ai/
+
+Built by [OnHairShow](https://www.onhairshow.com/) — glueless HD lace front human hair wigs.
+
 ## Features
 
 - Six face-shape styling guides: oval, round, square, heart, oblong and diamond.

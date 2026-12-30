@@ -131,7 +131,9 @@ export function setupBrowserApp({
       <article class="rec"><h3>${colorTitle}</h3>
         <ul>${recommendation.colors.map((color) => `<li>${color}</li>`).join("")}</ul>
         ${tone === "uncertain" ? "<p>These are examples, not a color match. Compare swatches in natural daylight.</p>" : ""}</article>
-      <article class="rec"><h3>Go easy on</h3><p>${recommendation.avoid}</p></article>`;
+      <article class="rec"><h3>Go easy on</h3><p>${recommendation.avoid}</p></article>
+      <article class="rec"><h3>See these styles</h3>
+        <p>Browse glueless HD lace front wigs in these lengths and colors at <a href="https://www.onhairshow.com/" rel="noopener">OnHairShow</a>.</p></article>`;
     const explanation = source === "photo" ?
       "AI finds facial landmarks; transparent proportion rules estimate your face shape. Photo color is only a rough hint, not a reliable undertone diagnosis." :
       "These suggestions follow your selections. They are styling ideas, not rules about what you can wear.";
